@@ -7,7 +7,7 @@ I make UI mods for **[Foxhole](https://www.foxholegame.com/)**, to make the game
 | Mod | |
 |---|---|
 | **[Clean Icons Essential](https://ashdeuzofr.itch.io/foxhole-clean-icons-essential)** | Sharper, cleaner icons: instantly recognize your weapons, ammo, vehicles and resources. Available on GitHub: [Clean-Icons-Essential](https://github.com/AshdeuzoFR/Clean-Icons-Essential) |
-| **[Clean UI Essential](https://ashdeuzofr.itch.io/foxhole-clean-ui-essential)** | A cleaner Foxhole interface. Available on GitHub: [Clean-UI-Essential](https://github.com/AshdeuzoFR/Clean-Icons-Essential) |
+| **[Clean UI Essential](https://ashdeuzofr.itch.io/foxhole-clean-ui-essential)** | A cleaner Foxhole interface. Available on GitHub: [Clean-UI-Essential](https://github.com/AshdeuzoFR/Clean-UI-Essential) |
 
 ### 🛠️ Clean Icons Creator *(private)*
 
